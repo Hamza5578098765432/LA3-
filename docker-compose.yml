@@ -1,0 +1,6 @@
+services:
+  cicd-build-predictor:
+    image: ${IMAGE_NAME:-cicd-build-predictor:latest}
+    volumes:
+      - ./test/input:/input/data:ro
+      - ./test/output:/output
